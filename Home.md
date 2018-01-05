@@ -24,4 +24,4 @@ Now connect up your PHP application with:
     <?php
           $smysql = mysql_connect( "127.0.0.1:3307", "dbuser", "PASS" );
           mysql_select_db( "db", $smysql ); 
-    m?>
+    ?>
